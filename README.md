@@ -1,4 +1,4 @@
-# SAXPY Benchmark (C vs. x86-64 NASM)
+<img width="545" height="582" alt="image" src="https://github.com/user-attachments/assets/6041f931-be44-46e8-8b55-f15a9258ff60" /># SAXPY Benchmark (C vs. x86-64 NASM)
 
 ## Benchmark Results
 
@@ -6,9 +6,9 @@ Average execution time over **30 measured runs** (after **3 warm-up runs**) in `
 
 | Vector Size | C Average Time | Assembly Average Time | Faster |
 |-------------|---------------:|----------------------:|--------|
-| `2^20` (1,048,576) | 0.794 ms | 0.869 ms | C |
-| `2^24` (16,777,216) | 13.471 ms | 13.579 ms | C |
-| `2^30` (1,073,741,824) | 1096.724 ms | 1412.568 ms | C |
+| `2^20` (1,048,576) | 0.796 ms | 0.781 ms | Assembly |
+| `2^24` (16,777,216) | 13.666 ms | 12.942 ms | Assembly |
+| `2^30` (1,073,741,824) | 898.191 ms | 863.366 ms | Assembly |
 
 ---
 
@@ -24,7 +24,7 @@ Average execution time over **30 measured runs** (after **3 warm-up runs**) in `
 ## Program Output Screenshots
 
 ### Vector Size `2^20` (1,048,576)
-![Vector Size 2^20 Output](screenshots/2^20.png)
+![Vector Size 2^20 Output]<img width="545" height="582" alt="image" src="https://github.com/user-attachments/assets/434204aa-85dd-48fe-8f50-cdf84623f589" />
 
 ### Vector Size `2^24` (16,777,216)
 ![Vector Size 2^24 Output](screenshots/2^24.png)
