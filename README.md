@@ -29,8 +29,15 @@ Average execution time over **30 measured runs** (after **3 warm-up runs**) in `
 ### Vector Size `2^24` (16,777,216)
 ![Vector Size 2^24 Output](screenshots/2^24.png)
 
-### Vector Size `2^30` (1,073,741,824)
+### Vector Size `2^30` (1,073 ,741,824)
 ![Vector Size 2^30 Output](screenshots/2^30.png)
 
 ### Final Benchmark Summary
 ![Final Benchmark Summary](screenshots/Benchmark.png)
+
+### Video: 
+https://github.com/user-attachments/assets/eb5e684f-3f25-4b1e-b55a-70fc1f47c402
+
+
+
+
